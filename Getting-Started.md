@@ -27,4 +27,6 @@ The builds are unsigned. Your operating system may display a trust warning. Veri
 
 ## First case
 
-Import `examples/sample-case.json`, open the **Evidence** tab, and select **Simulate**. The sample uses reserved addresses and synthetic identities.
+Import `examples/sample-case.json`, open the **Evidence** tab, and select **Simulate**. Switch among the four attack-pattern tabs to compare their different paths and evidence. The sample uses reserved addresses and synthetic identities.
+
+The `examples/messy-evidence.*` files provide synthetic JSONL, CSV, CEF, syslog, key-value, and plain-text records for normalization testing.

@@ -1,5 +1,11 @@
 # Input Format
 
+## Accepted evidence
+
+BreachTrace accepts JSON objects and arrays, JSONL, CSV/TSV with quoted fields, key-value records, RFC-style syslog, CEF, and unstructured text. Parsing is best-effort: an unrecognized record is retained as plain evidence instead of being discarded.
+
+Common aliases are normalized for timestamp, actor, source and destination IP, asset, action, and outcome. Source classification recognizes the known-source catalog but remains visible for analyst validation. Original imported content stays in the case evidence; the normalized representation is derived in memory.
+
 ## BreachTrace case JSON
 
 The application accepts schema version `1`:
@@ -41,4 +47,4 @@ RESOURCE-NAME | resource type | IP address or zone
 CONTROL-NAME | protected scope | enabled, disabled, blocked, or review
 ```
 
-Raw evidence remains unmodified in the case view. Include timestamps and stable source identifiers when available. Redact secrets, tokens, passwords, and unrelated personal data before import.
+Raw evidence remains unmodified in the case input. The selected-evidence panel shows the original record for line-oriented formats; JSON arrays are shown as their individual serialized records. Include timestamps and stable source identifiers when available. Redact secrets, tokens, passwords, and unrelated personal data before import.

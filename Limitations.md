@@ -1,7 +1,7 @@
 # Limitations
 
 - BreachTrace generates investigation hypotheses, not proof of compromise.
-- Log parsing is keyword-assisted and does not replace vendor-native normalization.
+- Evidence normalization is best-effort and does not replace authoritative vendor parsers or the original records.
 - Timestamps from plain text are displayed as supplied; clock normalization remains an analyst task.
 - The current graph models a focused identity-to-data path rather than every asset in a large enterprise.
 - Case JSON exports are not encrypted by the application.

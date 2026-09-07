@@ -18,7 +18,3 @@ BreachTrace is intended for local use with sensitive incident-response context.
 - Store exported JSON only in approved encrypted storage.
 - Do not attach case data to public GitHub issues.
 - Treat generated paths as hypotheses until each hop is validated.
-
-## Reporting a vulnerability
-
-Use the repository's private GitHub Security Advisories rather than a public issue. Do not include client evidence in the report unless an approved private process exists.
