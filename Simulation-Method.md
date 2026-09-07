@@ -13,4 +13,4 @@ The simulator associates evidence terms with the most relevant topology stages, 
 
 The selected evidence panel shows the exact supporting line or states that no direct event was supplied. BreachTrace does not claim that a vulnerability was exploited and does not automatically attribute an attacker.
 
-The sample scenarios are demonstrations. Use **Case hypothesis** for client-specific input.
+The included sample case contains synthetic evidence for demonstration. Every simulation is generated from the current case input.
